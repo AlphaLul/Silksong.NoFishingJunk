@@ -8,7 +8,7 @@ namespace = "AlphaLul"
 description = "A mod that removes junk from fishing"
 
 # Replace this with a correct repo URL if the default is not accurate
-websiteUrl = "https://github.com/AlphaLul/NoFishingJunk"
+websiteUrl = "https://github.com/AlphaLul/Silksong.NoFishingJunk"
 containsNsfwContent = false
 
 
